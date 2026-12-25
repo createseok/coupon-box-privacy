@@ -2,7 +2,7 @@
 
 
 시행일: 2026년 12월 20일 (최초 시행 2026년 11월 2일)  
-개발자: createseok  
+개발자: dailyworker  
 문의: [GitHub 문의 남기기](https://github.com/createseok/coupon-box-privacy/issues)
 
 ## 1. 수집하는 개인정보
